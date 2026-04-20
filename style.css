@@ -1,0 +1,240 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f3f3;
+  color: #1f2937;
+}
+
+.page-frame {
+  width: 94%;
+  max-width: 1360px;
+  height: 92vh;
+  margin: 4vh auto;
+  border: none;
+  background-color: #ffffff;
+  padding: 18px 28px 20px;
+  overflow: hidden;
+}
+
+.navbar {
+  width: 100%;
+  white-space: nowrap;
+  margin-bottom: 16px;
+}
+
+.logo,
+.nav-links,
+.username {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.logo {
+  width: 20%;
+  font-size: clamp(28px, 2.2vw, 40px);
+  font-weight: 700;
+  color: #2f4f70;
+  padding-left: 12px;
+}
+
+.nav-links {
+  width: 58%;
+  text-align: center;
+}
+
+.nav-links a {
+  display: inline-block;
+  text-decoration: none;
+  color: #5a6774;
+  font-size: clamp(16px, 1.4vw, 34px);
+  margin: 0 clamp(8px, 1vw, 22px);
+}
+
+.nav-links a:hover {
+  color: #229ce9;
+}
+
+.username {
+  width: 20%;
+  text-align: right;
+  font-size: clamp(14px, 1.1vw, 24px);
+  color: #2196dd;
+  font-weight: 600;
+  background-color: #e7f4ff;
+  border-radius: 14px;
+  padding: clamp(10px, 0.8vw, 16px) clamp(12px, 1vw, 20px);
+}
+
+.hero-section {
+  height: calc(100% - 96px);
+  font-size: 0;
+  white-space: nowrap;
+}
+
+.hero-left,
+.hero-right {
+  display: inline-block;
+  vertical-align: top;
+  height: 100%;
+  font-size: 16px;
+}
+
+.hero-left {
+  width: 52%;
+  white-space: normal;
+  padding: clamp(16px, 1.4vw, 28px) 0 12px clamp(24px, 5vw, 80px);
+}
+
+.hero-left h1 {
+  font-size: clamp(32px, 3.3vw, 62px);
+  line-height: 1.15;
+  color: #4b5e70;
+  font-weight: 700;
+  margin-bottom: clamp(10px, 1vw, 18px);
+}
+
+.hero-left h1 span {
+  color: #1fa2ec;
+}
+
+.hero-left p {
+  font-size: clamp(15px, 1.2vw, 24px);
+  line-height: 1.4;
+  color: #97a1ad;
+  max-width: 90%;
+  margin-bottom: clamp(14px, 1.2vw, 22px);
+}
+
+.hero-left button {
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background-color: #22a8ef;
+  font-size: clamp(16px, 1.2vw, 24px);
+  font-weight: 600;
+  padding: clamp(10px, 0.9vw, 16px) clamp(20px, 2vw, 34px);
+  border-radius: 22px;
+}
+
+.hero-left button:hover {
+  background-color: #1197df;
+}
+
+.hero-right {
+  width: 48%;
+  position: relative;
+  text-align: center;
+  padding-top: 16px;
+  overflow: hidden;
+}
+
+.hero-image {
+  position: absolute;
+  right: 4%;
+  bottom: 0;
+  width: min(92%, 620px);
+  max-height: 95%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 1200px) {
+  .logo {
+    font-size: 28px;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    margin: 0 12px;
+  }
+
+  .username {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+
+  .hero-left {
+    padding-left: 36px;
+  }
+
+  .hero-left h1 {
+    font-size: 40px;
+  }
+
+  .hero-left p {
+    font-size: 20px;
+  }
+
+  .hero-left button {
+    font-size: 18px;
+    padding: 12px 26px;
+  }
+
+  .hero-image {
+    width: min(94%, 520px);
+  }
+}
+
+@media (max-width: 900px) {
+  .page-frame {
+    height: auto;
+    min-height: 92vh;
+    overflow: visible;
+  }
+
+  .navbar {
+    white-space: normal;
+    text-align: center;
+    margin-bottom: 18px;
+  }
+
+  .logo,
+  .nav-links,
+  .username {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+
+  .hero-section {
+    height: auto;
+    white-space: normal;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-left {
+    padding: 16px 10px;
+    text-align: center;
+  }
+
+  .hero-left h1 {
+    font-size: 36px;
+  }
+
+  .hero-left p {
+    font-size: 20px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-right {
+    padding-bottom: 18px;
+    min-height: 340px;
+  }
+
+  .hero-image {
+    position: static;
+    width: min(86%, 420px);
+    max-height: none;
+  }
+}
